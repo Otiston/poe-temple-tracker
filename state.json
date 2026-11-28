@@ -2,9 +2,9 @@
     "version":  1,
     "sessionStart":  1795824723,
     "resets":  2,
-    "cursorTime":  1795869862,
-    "lastPoll":  1795870255,
-    "lastSuccess":  1795870255,
+    "cursorTime":  1795870534,
+    "lastPoll":  1795870543,
+    "lastSuccess":  1795870544,
     "lastError":  null,
     "salt":  "7ae253cb452d3daa46ff7c3eb459a273f3ee03b4279b2c8f565d06551c0dcfbd",
     "members":  [
@@ -92,6 +92,14 @@
                         "id":  "4284128010",
                         "time":  1795863576,
                         "account":  "Narberal_gamma#0313",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4284425203",
+                        "time":  1795870534,
+                        "account":  "baadboy#6876",
                         "action":  "added",
                         "league":  "Covens",
                         "stash":  "Atziri"
