@@ -2,14 +2,10 @@
     "version":  1,
     "sessionStart":  1795824723,
     "resets":  2,
-    "cursorTime":  1795891548,
-    "lastPoll":  1795982145,
-    "lastSuccess":  1795892139,
-    "lastError":  {
-                      "code":  "unauthorized",
-                      "detail":  "HTTP 401",
-                      "time":  1795982146
-                  },
+    "cursorTime":  1795981681,
+    "lastPoll":  1795982216,
+    "lastSuccess":  1795982218,
+    "lastError":  null,
     "salt":  "7ae253cb452d3daa46ff7c3eb459a273f3ee03b4279b2c8f565d06551c0dcfbd",
     "members":  [
                     "Narberal_gamma#0313",
@@ -208,6 +204,102 @@
                         "id":  "4285130365",
                         "time":  1795885545,
                         "account":  "baadboy#6876",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287256558",
+                        "time":  1795945280,
+                        "account":  "Shaba87#5191",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287256545",
+                        "time":  1795945280,
+                        "account":  "Shaba87#5191",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287256499",
+                        "time":  1795945278,
+                        "account":  "Shaba87#5191",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287256449",
+                        "time":  1795945277,
+                        "account":  "Shaba87#5191",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287235011",
+                        "time":  1795944644,
+                        "account":  "Shaba87#5191",
+                        "action":  "removed",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287234979",
+                        "time":  1795944643,
+                        "account":  "Shaba87#5191",
+                        "action":  "removed",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287234970",
+                        "time":  1795944643,
+                        "account":  "Shaba87#5191",
+                        "action":  "removed",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287234963",
+                        "time":  1795944643,
+                        "account":  "Shaba87#5191",
+                        "action":  "removed",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287233402",
+                        "time":  1795944593,
+                        "account":  "Shaba87#5191",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287233347",
+                        "time":  1795944592,
+                        "account":  "Shaba87#5191",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287233327",
+                        "time":  1795944591,
+                        "account":  "Shaba87#5191",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4287233305",
+                        "time":  1795944590,
+                        "account":  "Shaba87#5191",
                         "action":  "added",
                         "league":  "Covens",
                         "stash":  "Atziri"
