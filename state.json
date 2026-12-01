@@ -2,9 +2,9 @@
     "version":  1,
     "sessionStart":  1796072912,
     "resets":  3,
-    "cursorTime":  1796089167,
-    "lastPoll":  1796089549,
-    "lastSuccess":  1796089549,
+    "cursorTime":  1796089586,
+    "lastPoll":  1796089851,
+    "lastSuccess":  1796089851,
     "lastError":  null,
     "salt":  "7ae253cb452d3daa46ff7c3eb459a273f3ee03b4279b2c8f565d06551c0dcfbd",
     "members":  [
@@ -16,7 +16,78 @@
                     "The_Arkhatraz#1952"
                 ],
     "entries":  [
-
+                    {
+                        "id":  "4292117482",
+                        "time":  1796089586,
+                        "account":  "apocalypses#2836",
+                        "action":  "removed",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4292117260",
+                        "time":  1796089579,
+                        "account":  "apocalypses#2836",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4292117248",
+                        "time":  1796089579,
+                        "account":  "apocalypses#2836",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4292117239",
+                        "time":  1796089579,
+                        "account":  "apocalypses#2836",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4292117209",
+                        "time":  1796089578,
+                        "account":  "apocalypses#2836",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4292117201",
+                        "time":  1796089577,
+                        "account":  "apocalypses#2836",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4292117190",
+                        "time":  1796089577,
+                        "account":  "apocalypses#2836",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4292117173",
+                        "time":  1796089577,
+                        "account":  "apocalypses#2836",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4292117154",
+                        "time":  1796089576,
+                        "account":  "apocalypses#2836",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    }
                 ],
     "archives":  [
                      {
