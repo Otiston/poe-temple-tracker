@@ -3,9 +3,13 @@
     "sessionStart":  1796072912,
     "resets":  3,
     "cursorTime":  1796091840,
-    "lastPoll":  1796117470,
+    "lastPoll":  1796117741,
     "lastSuccess":  1796117470,
-    "lastError":  null,
+    "lastError":  {
+                      "code":  "forbidden",
+                      "detail":  "HTTP 403",
+                      "time":  1796117742
+                  },
     "salt":  "7ae253cb452d3daa46ff7c3eb459a273f3ee03b4279b2c8f565d06551c0dcfbd",
     "members":  [
                     "Narberal_gamma#0313",
