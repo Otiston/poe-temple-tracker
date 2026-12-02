@@ -2,9 +2,9 @@
     "version":  1,
     "sessionStart":  1796072912,
     "resets":  3,
-    "cursorTime":  1796171727,
-    "lastPoll":  1796175065,
-    "lastSuccess":  1796175065,
+    "cursorTime":  1796175198,
+    "lastPoll":  1796175342,
+    "lastSuccess":  1796175342,
     "lastError":  null,
     "salt":  "7ae253cb452d3daa46ff7c3eb459a273f3ee03b4279b2c8f565d06551c0dcfbd",
     "members":  [
@@ -116,6 +116,14 @@
                         "id":  "4294356332",
                         "time":  1796162942,
                         "account":  "apocalypses#2836",
+                        "action":  "added",
+                        "league":  "Covens",
+                        "stash":  "Atziri"
+                    },
+                    {
+                        "id":  "4294639864",
+                        "time":  1796175198,
+                        "account":  "baadboy#6876",
                         "action":  "added",
                         "league":  "Covens",
                         "stash":  "Atziri"
