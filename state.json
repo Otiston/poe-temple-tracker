@@ -3,9 +3,13 @@
     "sessionStart":  1796223658,
     "resets":  4,
     "cursorTime":  1796590099,
-    "lastPoll":  1796591140,
+    "lastPoll":  1796591449,
     "lastSuccess":  1796591140,
-    "lastError":  null,
+    "lastError":  {
+                      "code":  "cloudflare",
+                      "detail":  "HTTP 503",
+                      "time":  1796591449
+                  },
     "salt":  "7ae253cb452d3daa46ff7c3eb459a273f3ee03b4279b2c8f565d06551c0dcfbd",
     "members":  [
                     "Narberal_gamma#0313",
