@@ -3,12 +3,12 @@
     "sessionStart":  1796223658,
     "resets":  4,
     "cursorTime":  1796685688,
-    "lastPoll":  1796916672,
+    "lastPoll":  1796916941,
     "lastSuccess":  1796731545,
     "lastError":  {
-                      "code":  "forbidden",
-                      "detail":  "HTTP 403",
-                      "time":  1796916672
+                      "code":  "unauthorized",
+                      "detail":  "HTTP 401",
+                      "time":  1796916941
                   },
     "salt":  "7ae253cb452d3daa46ff7c3eb459a273f3ee03b4279b2c8f565d06551c0dcfbd",
     "members":  [
